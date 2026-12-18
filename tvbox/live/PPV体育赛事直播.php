@@ -97,14 +97,14 @@ https://ppv.passwdwork.us.ci/?proxy=1&id=247-willow
 https://ppv.passwdwork.us.ci/?proxy=1&id=247-fox-cricket
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg" group-title="Darts",Sky Sports Darts (08:00 ~ 08:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=sky-sports-darts-33944
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7884fb3a1f8e0d6da8716b1833e11453-thumbnail.jpg" group-title="Football",Frosinone vs. Lazio (01:30 ~ 04:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=seriea/2026-12-18/fro-laz
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ae3bdfd9050fc518218e41defebe707d-thumbnail.jpg" group-title="Football",Telstar vs. Willem II (03:00 ~ 05:30)
 https://ppv.passwdwork.us.ci/?proxy=1&id=eredivisie/2026-12-18/tel-wil
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/db0357b3f5e7dd75c83521ce61958d9c-thumbnail.jpg" group-title="Football",Bayern Munich vs. Werder Bremen (03:30 ~ 06:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=bundesliga/2026-12-18/bay-svw
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f92ab02d0c72f637aa91cb8ed38f9f82-thumbnail.jpg" group-title="Football",Lecce vs. Inter Milan (03:45 ~ 06:15)
 https://ppv.passwdwork.us.ci/?proxy=1&id=seriea/2026-12-18/lec-int
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/03c21af69980e4bac5a71b6146d2c744-thumbnail.jpg" group-title="Football",West Bromwich Albion vs. Sheffield United (04:00 ~ 06:30)
+https://ppv.passwdwork.us.ci/?proxy=1&id=efl-championship/2026-12-18/wba-shu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/39502cdd1a8fedd7b31079dcac72ab3e-thumbnail.jpg" group-title="Football",Vancouver Whitecaps vs. New England Revolution (10:00 ~ 13:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=mls/2026-12-18/van-ne
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/09141ba7117eca0db4164ba834856017-thumbnail.jpg" group-title="Football",Brentford vs. Newcastle United (20:30 ~ 23:00)
