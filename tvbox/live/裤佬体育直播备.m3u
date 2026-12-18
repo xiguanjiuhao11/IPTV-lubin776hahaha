@@ -1,32 +1,28 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/18 21:33:40
-# 当前直播场次: 13 场
+# 北京时间: 2026/12/18 21:44:01
+# 当前直播场次: 12 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="菲州长杯" tvg-name="[19:00] 公路勇士 VS 菲律宾电信TNT (高清K)",[19:00] 公路勇士 VS 菲律宾电信TNT (高清K)
-https://hello.ooo0ooo.top/live/3964106.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="菲州长杯" tvg-name="[19:00] 公路勇士 VS 菲律宾电信TNT (高清B)",[19:00] 公路勇士 VS 菲律宾电信TNT (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3964106.m3u8?txSecret=c0ae7e40075a0af5743d742893ff57e5&txTime=6B268751
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="马来超" tvg-name="[21:00] 星城 VS 文莱DPMM (高清K)",[21:00] 星城 VS 文莱DPMM (高清K)
 https://hello.ooo0ooo.top/live/4598775.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="马来超" tvg-name="[21:00] 星城 VS 文莱DPMM (CCTV)",[21:00] 星城 VS 文莱DPMM (CCTV)
 https://hello.ooo0ooo.top/play/4598775.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="马来超" tvg-name="[21:00] 星城 VS 文莱DPMM (高清B)",[21:00] 星城 VS 文莱DPMM (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4598775.m3u8?txSecret=0de28fee1ad6592edeecc9998636cb6a&txTime=6B268751
+https://pul-tenm.gkykp.com/live/sd-1-4598775.m3u8?txSecret=eb31c645dec9271969f4f713683fbae3&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="沙特超" tvg-name="[21:00] 塞哈特海湾 VS 迪里耶 (高清K)",[21:00] 塞哈特海湾 VS 迪里耶 (高清K)
 https://hello.ooo0ooo.top/live/4599680.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="沙特超" tvg-name="[21:00] 塞哈特海湾 VS 迪里耶 (CCTV)",[21:00] 塞哈特海湾 VS 迪里耶 (CCTV)
 https://hello.ooo0ooo.top/play/4599680.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="沙特超" tvg-name="[21:00] 塞哈特海湾 VS 迪里耶 (高清B)",[21:00] 塞哈特海湾 VS 迪里耶 (高清B)
-https://pul-tenm.gkykp.com/live/hd-en-1-4599680.m3u8?txSecret=4b82eb86186a77584aeca6a92b786c62&txTime=6B268751
+https://pul-tenm.gkykp.com/live/hd-en-1-4599680.m3u8?txSecret=2f6273dc76b8bb3dfa9e4e131c5fad48&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="以超" tvg-name="[20:00] 耶路撒冷工人 VS 佩塔提克瓦工人 (高清K)",[20:00] 耶路撒冷工人 VS 佩塔提克瓦工人 (高清K)
 https://hello.ooo0ooo.top/live/4557022.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="以超" tvg-name="[20:00] 耶路撒冷工人 VS 佩塔提克瓦工人 (CCTV)",[20:00] 耶路撒冷工人 VS 佩塔提克瓦工人 (CCTV)
 https://hello.ooo0ooo.top/play/4557022.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="以超" tvg-name="[20:00] 耶路撒冷工人 VS 佩塔提克瓦工人 (高清B)",[20:00] 耶路撒冷工人 VS 佩塔提克瓦工人 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4557022.m3u8?txSecret=867174c31702d4885b058990cb5700b6&txTime=6B268751
+https://pul-tenm.gkykp.com/live/sd-1-4557022.m3u8?txSecret=ee7f65b6b074bd5d9b019a765aa196d1&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="以甲" tvg-name="[21:00] 阿富拉夏普尔 VS 阿基纳扎力 (高清K)",[21:00] 阿富拉夏普尔 VS 阿基纳扎力 (高清K)
 https://hello.ooo0ooo.top/live/4557235.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="以色列篮球超级联赛" tvg-name="[19:00] 霍隆夏普尔 VS 马卡比阿什杜德 (高清K)",[19:00] 霍隆夏普尔 VS 马卡比阿什杜德 (高清K)
@@ -36,36 +32,36 @@ https://hello.ooo0ooo.top/live/4614467.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[20:00] 巴厘联 VS 永亚卡达 (CCTV)",[20:00] 巴厘联 VS 永亚卡达 (CCTV)
 https://hello.ooo0ooo.top/play/4614467.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[20:00] 巴厘联 VS 永亚卡达 (高清B)",[20:00] 巴厘联 VS 永亚卡达 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4614467.m3u8?txSecret=084512eaa802cdf58c6fa344ca5daf86&txTime=6B268751
+https://pul-tenm.gkykp.com/live/sd-1-4614467.m3u8?txSecret=3cba244bc0ab63f9276f6dbe045fd8f8&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[20:00] 培斯塔坦格朗 VS 帕尔斯巴亚 (高清K)",[20:00] 培斯塔坦格朗 VS 帕尔斯巴亚 (高清K)
 https://hello.ooo0ooo.top/live/4614468.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[20:00] 培斯塔坦格朗 VS 帕尔斯巴亚 (CCTV)",[20:00] 培斯塔坦格朗 VS 帕尔斯巴亚 (CCTV)
 https://hello.ooo0ooo.top/play/4614468.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[20:00] 培斯塔坦格朗 VS 帕尔斯巴亚 (高清B)",[20:00] 培斯塔坦格朗 VS 帕尔斯巴亚 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4614468.m3u8?txSecret=33b4db21dfda7517639827f6602d5179&txTime=6B268751
+https://pul-tenm.gkykp.com/live/sd-1-4614468.m3u8?txSecret=af9eb5fe9deb04e35709796a2ec29e79&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="越南联" tvg-name="[20:15] 越电信体工 VS 嘉莱黄英 (高清K)",[20:15] 越电信体工 VS 嘉莱黄英 (高清K)
 https://hello.ooo0ooo.top/live/4636640.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="越南联" tvg-name="[20:15] 越电信体工 VS 嘉莱黄英 (CCTV)",[20:15] 越电信体工 VS 嘉莱黄英 (CCTV)
 https://hello.ooo0ooo.top/play/4636640.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="越南联" tvg-name="[20:15] 越电信体工 VS 嘉莱黄英 (高清B)",[20:15] 越电信体工 VS 嘉莱黄英 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4636640.m3u8?txSecret=34fde08f550a5473d30433475ca4d063&txTime=6B268751
+https://pul-tenm.gkykp.com/live/sd-1-4636640.m3u8?txSecret=485e3805d477cdda4b83520a5ebcfe16&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中NBL" tvg-name="[20:00] 合肥狂风 VS 贵州猛龙 (高清K)",[20:00] 合肥狂风 VS 贵州猛龙 (高清K)
 https://hello.ooo0ooo.top/live/3960606.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中NBL" tvg-name="[20:00] 合肥狂风 VS 贵州猛龙 (高清B)",[20:00] 合肥狂风 VS 贵州猛龙 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3960606.m3u8?txSecret=8ad8e1bb907f5cd42330aea58ff457ef&txTime=6B268751
+https://pul-tenm.gkykp.com/live/sd-2-3960606.m3u8?txSecret=8880098324e954f4e1f2fef1d24f0680&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中NBL" tvg-name="[20:00] 湖北文旅 VS 焦作云台山 (高清K)",[20:00] 湖北文旅 VS 焦作云台山 (高清K)
 https://hello.ooo0ooo.top/live/3960607.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中NBL" tvg-name="[20:00] 湖北文旅 VS 焦作云台山 (高清B)",[20:00] 湖北文旅 VS 焦作云台山 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3960607.m3u8?txSecret=16e2045488fb4591601a806ba6fb057a&txTime=6B268751
+https://pul-tenm.gkykp.com/live/sd-2-3960607.m3u8?txSecret=97aee6188ce91ee8506dde5d81c52aec&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="CBA" tvg-name="[19:35] 同曦 VS 上海 (高清K)",[19:35] 同曦 VS 上海 (高清K)
 https://hello.ooo0ooo.top/live/3941182.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="CBA" tvg-name="[19:35] 同曦 VS 上海 (CCTV)",[19:35] 同曦 VS 上海 (CCTV)
 https://hello.ooo0ooo.top/play/3941182.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="CBA" tvg-name="[19:35] 同曦 VS 上海 (高清B)",[19:35] 同曦 VS 上海 (高清B)
-https://pul-tenm.gkykp.com/live/hd-zh-2-3941182.m3u8?txSecret=136cca49ba30a7e444bc8f256c6169d0&txTime=6B268751
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941182.m3u8?txSecret=25df573e6cae0524bce4ad96200fd98f&txTime=6B2689A9
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="CBA" tvg-name="[20:00] 新疆 VS 宁波 (高清K)",[20:00] 新疆 VS 宁波 (高清K)
 https://hello.ooo0ooo.top/live/3941185.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="CBA" tvg-name="[20:00] 新疆 VS 宁波 (CCTV)",[20:00] 新疆 VS 宁波 (CCTV)
 https://hello.ooo0ooo.top/play/3941185.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="CBA" tvg-name="[20:00] 新疆 VS 宁波 (高清B)",[20:00] 新疆 VS 宁波 (高清B)
-https://pul-tenm.gkykp.com/live/hd-zh-2-3941185.m3u8?txSecret=4b2df0e4e72fe62a6d6930e1e81ca81d&txTime=6B268751
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941185.m3u8?txSecret=50547a2f7d5f325e337e07fecc5b6182&txTime=6B2689A9
