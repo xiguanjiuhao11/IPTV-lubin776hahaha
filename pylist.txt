@@ -247,6 +247,10 @@ py_apple|🍎┃苹果┃影视|type: 3|api: http://fmys.top/py/apple.py
 兄弟影视|兄弟影视|type: 3|api: https://gitee.com/hulanlu/04/raw/master/py/兄弟影视.min.py
 奇优动漫|奇优动漫|type: 3|api: https://gitee.com/hulanlu/04/raw/master/lib/奇优动漫.py
 零度|🥶┃零度┃影视|type: 3|api: https://gitee.com/hulanlu/04/raw/master/lib/lingdu.py
+咕噜1080p.py|咕噜1080|type: 3|api: http://150.158.52.248/tgyg/py/咕噜1080p.py
+九合一版|九合一版.py|type: 3|api: http://150.158.52.248/tgyg/py/九合一版.py
+各种豆采集.py|各种豆采集|type: 3|api: http://150.158.52.248/tgyg/py/各种豆采集.py
+初见影视.py|初见影视.py|type: 3|api: http://150.158.52.248/tgyg/py/初见影视.py
 推特APP|✨Aries|推特APP✨|type: 3|api: https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/py/推特APP.py
 好色™ Tv|✨Aries|好色™ Tv.py✨|type: 3|api: https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/py/好色™ Tv.py
 lavAPP.py|lavAPP.py|type: 3|api: https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/plugin/adult/lavAPP.py
@@ -262,6 +266,8 @@ Xhamster.py|Xhamster.py|type: 3|api: https://raw.githubusercontent.com/yuanwango
 推特APP.py|推特APP.py|type: 3|api: https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/plugin/adult/推特APP.py
 短剧|🦛短剧|type: 3|api: https://gitee.com/PizazzXS/another-d/raw/master/movie/py/HMDJ.py
 push_agent1|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
+短剧搜|短剧搜|type: 3|api: https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py
+Emby|Emby|type: 3|api: https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py
 椰子|椰子|type: 3|api: https://pan.szfx.top/down.php/00d2c2b1f00269354f1ec838663fa8f2.py
 幕启|幕启|type: 3|api: https://pan.szfx.top/down.php/442c4d44236655659687fb98c2f62625.py
 追忆|追忆|type: 3|api: https://pan.szfx.top/down.php/df8416dcdee4dab62d8dd3c3a8e43831.py
@@ -292,10 +298,6 @@ py_米盘搜|😳米盘┃搜索|type: 3|api: https://bitbucket.org/guot55/ygbh/
 py_yunduo|云朵影视[py]|type: 3|api: https://clun.top/py/yunduo.py
 py_国外|国外剧情[py]|type: 3|api: https://clun.top/py/py_guowaiju.py
 CliCli|CliCli｜动漫|type: 3|api: https://clun.top/py/CliCli动漫.py
-咕噜1080p.py|咕噜1080|type: 3|api: http://150.158.52.248/tgyg/py/咕噜1080p.py
-九合一版|九合一版.py|type: 3|api: http://150.158.52.248/tgyg/py/九合一版.py
-各种豆采集.py|各种豆采集|type: 3|api: http://150.158.52.248/tgyg/py/各种豆采集.py
-初见影视.py|初见影视.py|type: 3|api: http://150.158.52.248/tgyg/py/初见影视.py
 📺┃︎剧王┃短剧|📺┃剧王┃短剧|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/lubin776/tvbox/refs/heads/main/肥猫2026/lib/JWDJ.py
 追剧|追剧｜2K|type: 3|api: https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/追剧.py
 看剧影视|🥇看剧丨影视|type: 3|api: https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/py/AppToV5.py
