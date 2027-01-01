@@ -410,9 +410,9 @@
     },
     {
       "key": "SZ",
-      "name": "山楂影视",
+      "name": "🦋 山楂影视.py(关梯)",
       "type": 3,
-      "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/山楂影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -493,7 +493,7 @@
       "key": "qw",
       "name": "七味",
       "type": 3,
-      "api": "https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py",
+      "api": "https://pan.szfx.top/down.php/15672e3ed72e94d6e25ba507bd54aebc.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1474,7 +1474,7 @@
       "key": "高清点播",
       "name": "高清点播",
       "type": 3,
-      "api": "https://pan.vron.cn/down.php/323eba3848f29250c407a014113c784a.py",
+      "api": "https://pan.vron.cn/down.php/01be0102614c93a45a01c96c30c4b954.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1528,7 +1528,7 @@
       "key": "还行",
       "name": "还行",
       "type": 3,
-      "api": "https://pan.29o.cn/down.php/58019eaac174bc33efa304e43e2898fb.py",
+      "api": "https://pan.vron.cn/down.php/58019eaac174bc33efa304e43e2898fb.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1681,7 +1681,7 @@
       "key": "甜圈短剧",
       "name": "甜圈短剧",
       "type": 3,
-      "api": "https://pan.vron.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py",
+      "api": "https://pan.29o.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3227,7 +3227,7 @@
     },
     {
       "key": "央视PY",
-      "name": "丨央视丨",
+      "name": "央视",
       "type": 3,
       "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py",
       "searchable": 1,
@@ -3391,7 +3391,7 @@
       "key": "push_agent1",
       "name": "UC盘",
       "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
+      "api": "https://meow.668yun.top/api/s/qL9DBFJVAetJWLVTRCl5oLYzuInsydmL/网盘搜索.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3446,6 +3446,15 @@
       "name": "Emby",
       "type": 3,
       "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mino",
+      "name": "山楂影视",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

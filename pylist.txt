@@ -1,6 +1,6 @@
 央库云|🥇央视🔹大全|type: 3|api: https://7337.kstore.vip/xw/py/央库云.py
 存档emby|拾光┃EMBY|type: 3|api: http://47.96.82.41:5188/svip/py/py_emby.py
-甜圈短剧|甜圈短剧|type: 3|api: https://pan.vron.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py
+甜圈短剧|甜圈短剧|type: 3|api: https://pan.29o.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py
 锦鲤短剧|锦鲤｜短剧|type: 3|api: http://47.96.82.41:5188/svip/py/锦鲤短剧.py
 剧王短剧|剧王｜短剧|type: 3|api: https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py
 软软短剧|软软｜短剧|type: 3|api: http://47.96.82.41:5188/svip/py/软鸭短剧.py
@@ -54,7 +54,7 @@ ayf|🦋 爱壹帆影视.py|type: 3|api: https://ghfast.top/https://raw.githubus
 MH|🦋 麻花影视.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/麻花影视.py
 XH|🦋 星河影视.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/星河影视.py
 guanfeng|🦋 观风影视.py(关梯)|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/观风影视.py
-SZ|山楂影视|type: 3|api: https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py
+SZ|🦋 山楂影视.py(关梯)|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/山楂影视.py
 qmvm|🦋 七猫影视.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/七猫影视.py
 nmvm|🦋 农民影视.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/农民影视.py
 xc|🦋 星辰影院.py(关梯)|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/星辰影院.py
@@ -63,7 +63,7 @@ dttv|🦋 蛋挞TV.py|type: 3|api: https://ghfast.top/https://raw.githubusercont
 wstv|🦋 威视TV.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/威视TV.py
 dsys|🦋 毒舌影视.py(关梯)|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/毒舌影视.py
 456dy|🦋 456电影网.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/456电影网.py
-qw|七味|type: 3|api: https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py
+qw|七味|type: 3|api: https://pan.szfx.top/down.php/15672e3ed72e94d6e25ba507bd54aebc.py
 8tdy|🦋 八天电影.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/八天电影.py
 cjjh|🦋 采集聚合.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/采集聚合.py
 hmjc|🦋 河马剧场.py|type: 3|api: https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/河马剧场.py
@@ -202,11 +202,11 @@ bl|❤小哩｜4K测试|type: 3|api: https://gh-proxy.com/https:/raw.githubuserc
 山木|山木|type: 3|api: https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py
 应该可以|应该可以|type: 3|api: https://fastlink.cokey.xyz/f/AAvgsm/4K%E5%BD%B1%E8%A7%86.py
 爱影视|爱影视|type: 3|api: https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py
-高清点播|高清点播|type: 3|api: https://pan.vron.cn/down.php/323eba3848f29250c407a014113c784a.py
+高清点播|高清点播|type: 3|api: https://pan.vron.cn/down.php/01be0102614c93a45a01c96c30c4b954.py
 咕噜|咕噜|type: 3|api: https://mpimg.cn/down.php/2542f809bfd6602273ad747965ce77f9.py
 青麦|青麦|type: 3|api: https://mpimg.cn/down.php/ae21421b9e2ae3f513f4518db5ca030c.py
 橘汁|橘汁|type: 3|api: https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py
-还行|还行|type: 3|api: https://pan.29o.cn/down.php/58019eaac174bc33efa304e43e2898fb.py
+还行|还行|type: 3|api: https://pan.vron.cn/down.php/58019eaac174bc33efa304e43e2898fb.py
 云播|云播|type: 3|api: https://pan.vron.cn/down.php/50044f29473ab3d13de5d21fdf224154.py
 雪落|雪落|type: 3|api: https://mpimg.cn/down.php/f729b5a1d215a4cbaa147d67f85a410e.py
 4k-av|💓‍4k-av|type: 3|api: https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py
@@ -265,7 +265,7 @@ Xhamster.py|Xhamster.py|type: 3|api: https://raw.githubusercontent.com/yuanwango
 小红薯APP.py|小红薯APP.py|type: 3|api: https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/plugin/adult/小红薯APP.py
 推特APP.py|推特APP.py|type: 3|api: https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/plugin/adult/推特APP.py
 短剧|🦛短剧|type: 3|api: https://gitee.com/PizazzXS/another-d/raw/master/movie/py/HMDJ.py
-push_agent1|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
+push_agent1|UC盘|type: 3|api: https://meow.668yun.top/api/s/qL9DBFJVAetJWLVTRCl5oLYzuInsydmL/网盘搜索.py
 影|影|type: 3|api: https://meow.668yun.top/api/s/PsiRUxXiULlCxTgXqicRIvzZV21bayx1/影探.py
 短剧搜|短剧搜|type: 3|api: https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py
 Emby|Emby|type: 3|api: https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py
@@ -276,21 +276,21 @@ Emby|Emby|type: 3|api: https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTR
 盘库|盘库|type: 3|api: https://mpimg.cn/down.php/42c2170121ea4d0ce07e0d3dfc4d09d6.py
 看客|看客|type: 3|api: https://mpimg.cn/down.php/c6f6614f5fbdac88516b8a8542027f8e.py
 影视iy|影视iy|type: 3|api: https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py
+咖咖|咖咖|type: 3|api: https://mpimg.cn/down.php/bdad251789db31cc334bc0e3ae8346cb.py
 小鹿|小鹿|type: 3|api: https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py
 大师兄|大师兄|type: 3|api: https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py
 库克|库克|type: 3|api: https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py
-咖咖|咖咖|type: 3|api: https://mpimg.cn/down.php/bdad251789db31cc334bc0e3ae8346cb.py
 河豚|河豚|type: 3|api: https://mpimg.cn/down.php/f3a48cb6ac60402fd593c5acb5eb983a.py
-秒看|秒看|APP|type: 3|api: https://mpimg.cn/down.php/9db866f912f7531dc53b9588a699b176.py
 红果|红果|type: 3|api: https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py
 qkw1|全看影院|type: 3|api: https://mpimg.cn/down.php/dd661a252935cd30df6aa185e23d4488.py
 洛雪|洛雪|type: 3|api: https://mpimg.cn/down.php/5399ed2751f684161a0add82258995db.py
+mino|山楂影视|type: 3|api: https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py
 西瓜|西瓜|type: 3|api: https://meow.668yun.top/api/s/Kp2S08TE7dpIwYVKnJWyFPfdioM6FVTw/西瓜官方（有部分 4k）.py
 懂骗|懂骗|type: 3|api: https://meow.668yun.top/api/s/ZYpfL0zwfl8JPrvmGZiFxSbVo2T83fWN/懂片.py
 移动|移动|type: 3|api: https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py
 看剧AI|看剧AI|type: 3|api: https://mpimg.cn/down.php/f05fb3db58ed6eeb41e2e850f4b09115.py
 4kav|4kav|type: 3|api: https://mpimg.cn/down.php/f1b7cc309191d9e5e9269e612daea161.py
-央视PY|丨央视丨|type: 3|api: https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py
+央视PY|央视|type: 3|api: https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py
 py_4K影院|🥭4K┃影院|type: 3|api: https://bitbucket.org/guot55/ygbh/raw/main/pro/py/4K影院.py
 py_饭团PY|😢饭团┃PY|type: 3|api: https://bitbucket.org/guot55/ygbh/raw/main/pro/py/饭团影视.py
 py_两个BTPY|🥭两个┃BT|type: 3|api: https://bitbucket.org/guot55/ygbh/raw/main/pro/py/两个BT.py
@@ -322,6 +322,7 @@ CliCli|CliCli｜动漫|type: 3|api: https://clun.top/py/CliCli动漫.py
 23|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
 红果短剧|🎬红果｜短剧|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py
+秒看|秒看|APP|type: 3|api: https://mpimg.cn/down.php/9db866f912f7531dc53b9588a699b176.py
 py_蛋挞|蛋挞影视[py]|type: 3|api: https://clun.top/py/dantatv.py
 动漫|动漫|type: 3|api: https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py
 push_agent|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
